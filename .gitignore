@@ -1,0 +1,100 @@
+# ----------------------------------------------------------------------
+# Operating System Files
+# ----------------------------------------------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+
+# ----------------------------------------------------------------------
+# IDE & Editors
+# ----------------------------------------------------------------------
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+*.code-workspace
+
+# JetBrains / PhpStorm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Atom
+.apm/
+
+# ----------------------------------------------------------------------
+# PHP / Composer
+# ----------------------------------------------------------------------
+/vendor/
+composer.phar
+composer.lock
+.phpunit.result.cache
+
+# ----------------------------------------------------------------------
+# Application Specific
+# ----------------------------------------------------------------------
+# Environment variables (Sensitive Data)
+.env
+.env.local
+.env.backup
+.env.production
+config/db_config.php
+
+# Logs
+*.log
+error.log
+access.log
+debug.log
+/logs/
+
+# SQL Dumps (Optional - keep if you want to track schema, ignore if bulky data)
+# *.sql
+# !database.sql
+
+# Cache & Temporary Files
+*.cache
+*.tmp
+*.temp
+*.swp
+*.swo
+*.~
+
+# Uploads / User Content (Usually ignored in git)
+#/assets/uploads/
+#/storage/
+
+# Node.js (If used later)
+/node_modules/
+npm-debug.log
+yarn-error.log
